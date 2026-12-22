@@ -1,8 +1,8 @@
 function solution(n, control) {
-    for (let i = 0; i < control.length; i++) {
-        if (control[i] === 'w') n++;
-        else if (control[i] === 's') n--;
-        else if (control[i] === 'd') n += 10;
+    for (const char of control) {
+        if (char === 'w') n += 1;
+        else if (char === 's') n -= 1;
+        else if (char === 'd') n += 10;
         else n -= 10;
     }
     
